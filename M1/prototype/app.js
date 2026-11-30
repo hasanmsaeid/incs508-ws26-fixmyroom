@@ -402,6 +402,7 @@ function residentConfirm(id) {
   r.history.push({ t: now(), by: S.user, type: 'confirm' });
   setStatus(r, 'closed', S.user);
   persist();
+  UI.errors = [];
   UI.banner = { kind: 'ok', html: t('ok.closed') };
   render();
 }
