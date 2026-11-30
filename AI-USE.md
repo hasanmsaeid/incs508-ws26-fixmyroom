@@ -46,3 +46,14 @@ Every team member adds their own entries, committed from their own GitHub accoun
 ## Entries by other team members
 
 *Each member adds an entry here for any AI use of their own (date, tool, purpose and output, verification and changes).*
+
+### 4. Checking F4 – Track and close (R11–R13)
+
+| Field | Entry |
+|---|---|
+| Date | 1 Dec 2026 |
+| Tool | Claude (Anthropic), used through the Claude app |
+| Team member | Rawda Waffaey |
+| Purpose | Check feature F4 (R11–R13) in the prototype against the SRS (Section 4.4, BR-07, BR-08) and demo steps 9–10 (Outbox notifications, *My requests*, *Confirm fixed* / *Not fixed – reopen*). |
+| Output | A review of the F4 code in `app.js` and the F4 texts in `i18n.js`. *My requests* lists the resident's own and followed requests with status and planned visit date, and the detail view shows the dated history (R11). Every status change, including a reopen and the automatic close, notifies the reporter and all followers in their own language (R12, R04). Only the reporting resident sees *Confirm fixed* / *Not fixed – reopen*; reopening requires a reason and sets the request back to *Triaged*; a *Resolved* request closes automatically after 7 days (R13, BR-08). One bug found: after clicking *Not fixed – reopen* without a reason and then *Confirm fixed*, the red error message stayed on screen next to the success message. |
+| Verification and changes | The AI compared the code with each acceptance criterion of R11–R13 and BR-08. The bug was fixed in `M1/prototype/app.js`: `residentConfirm` now clears the error message, as `residentReopen` already did. Open point for the team: after a reopen, the request keeps its old assignee and visit date, so *My requests* still shows the old visit date until it is reassigned. The change was committed by Rawda Waffaey from her own GitHub account. |
