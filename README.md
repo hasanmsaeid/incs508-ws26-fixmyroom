@@ -12,7 +12,7 @@ Requirements Engineering (INCS508), German International University, Winter 2026
 | Hasan Mahmoud | 16005045 | [`hasanmsaeid`](https://github.com/hasanmsaeid) |
 | Ahmed Dakroury | 16004521 | [`ahmeddakroury`](https://github.com/ahmeddakroury) |
 | Rawda Waffaey | 16009445 | [`rawdawaffaey`](https://github.com/rawdawaffaey) |
-| Yehia El Aassy | `TODO` | [`YehiaAyman121`](https://github.com/YehiaAyman121) |
+| Yehia El Aassy | 16003761 | [`YehiaAyman121`](https://github.com/YehiaAyman121) |
 
 ## Milestone 1 (branch `Itr1`)
 
