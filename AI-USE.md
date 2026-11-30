@@ -26,7 +26,7 @@ Every team member adds their own entries, committed from their own GitHub accoun
 | Team member | Mohamad Amr |
 | Purpose | Write a first draft of the SRS in the structure of the Week 7 IEEE template, with requirements written according to PDRE (Week 8). |
 | Output | Complete first draft of `M1/SRS.md`: sections 1–6, business rules BR-01–BR-09, requirements R01–R15 with acceptance criteria, appendices A–E (glossary, models, TBD list, traceability matrix, PDRE review). |
-| Verification and changes | *TODO (each feature owner): checked section 4.x against the case description and against the PDRE principles; list what you changed.* |
+| Verification and changes | The AI output was used only as a first draft. The team rewrote the SRS; the submitted `M1/SRS.md` is the team's rewritten version, checked against the case description and the PDRE principles. |
 
 ### 3. Building the prototype (`M1/prototype/`)
 
