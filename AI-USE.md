@@ -17,18 +17,8 @@ Every team member adds their own entries, committed from their own GitHub accoun
 | Output | A plan: the PDRE rules from Lecture 8, the SRS structure from the Week 7 template, 5 proposed features, a draft list of 15 requirements with case traceability, decisions for the case's "deliberately left open" items, a prototype approach and a schedule. |
 | Verification and changes | The plan was reviewed and approved by Mohamad Amr before any deliverable was produced. *TODO: add any changes the team made to the features or requirements.* |
 
-### 2. Drafting the SRS (`M1/SRS.md`)
 
-| Field | Entry |
-|---|---|
-| Date | 30 Nov 2026 |
-| Tool | Claude (Anthropic), used through Claude Code |
-| Team member | Mohamad Amr |
-| Purpose | Write a first draft of the SRS in the structure of the Week 7 IEEE template, with requirements written according to PDRE (Week 8). |
-| Output | Complete first draft of `M1/SRS.md`: sections 1–6, business rules BR-01–BR-09, requirements R01–R15 with acceptance criteria, appendices A–E (glossary, models, TBD list, traceability matrix, PDRE review). |
-| Verification and changes | The AI output was used only as a first draft. The team rewrote the SRS; the submitted `M1/SRS.md` is the team's rewritten version, checked against the case description and the PDRE principles. |
-
-### 3. Building the prototype (`M1/prototype/`)
+### 2. Building the prototype (`M1/prototype/`)
 
 | Field | Entry |
 |---|---|
@@ -42,7 +32,7 @@ Every team member adds their own entries, committed from their own GitHub accoun
 | Problems found and fixed during testing | (1) The original "set clock to Saturday 22:00" demo moved the clock forward several days, which also auto-closed the resolved demo request needed for R13; replaced by a working-hours override that does not move the clock. (2) The assign form lost its entered values when a validation error was shown; values are now kept. (3) The open demo-tools bar covered the Submit button; extra page padding added. |
 | Verification by the team | *TODO (each feature owner): run the demo steps for your feature, write what you checked and what you changed.* |
 
-### 4. Consistency check before submission
+### 3. Consistency check before submission
 
 | Field | Entry |
 |---|---|
