@@ -1,0 +1,47 @@
+# AI Use Log
+
+This file records every use of AI tools in Milestone 1, as required by the project description: date, tool, team member, purpose and output, and how the output was verified, tested and modified.
+
+Every team member adds their own entries, committed from their own GitHub account.
+
+## Log
+
+### 1. Reading the course material and planning the milestone
+
+| Field | Entry |
+|---|---|
+| Date | 30 Nov 2026 |
+| Tool | Claude (Anthropic), used through Claude Code |
+| Team member | Mohamad Amr |
+| Purpose | Read the milestone description, the FixMyRoom case, Lectures 1–8, PA1–PA7, the IEEE SRS template and the example SRSs, and propose a plan for the milestone. |
+| Output | A plan: the PDRE rules from Lecture 8, the SRS structure from the Week 7 template, 5 proposed features, a draft list of 15 requirements with case traceability, decisions for the case's "deliberately left open" items, a prototype approach and a schedule. |
+| Verification and changes | The plan was reviewed and approved by Mohamad Amr before any deliverable was produced. *TODO: add any changes the team made to the features or requirements.* |
+
+### 2. Drafting the SRS (`M1/SRS.md`)
+
+| Field | Entry |
+|---|---|
+| Date | 30 Nov 2026 |
+| Tool | Claude (Anthropic), used through Claude Code |
+| Team member | Mohamad Amr |
+| Purpose | Write a first draft of the SRS in the structure of the Week 7 IEEE template, with requirements written according to PDRE (Week 8). |
+| Output | Complete first draft of `M1/SRS.md`: sections 1–6, business rules BR-01–BR-09, requirements R01–R15 with acceptance criteria, appendices A–E (glossary, models, TBD list, traceability matrix, PDRE review). |
+| Verification and changes | *TODO (each feature owner): checked section 4.x against the case description and against the PDRE principles; list what you changed.* |
+
+### 3. Building the prototype (`M1/prototype/`)
+
+| Field | Entry |
+|---|---|
+| Date | 30 Nov 2026 |
+| Tool | Claude (Anthropic), used through Claude Code |
+| Team member | Mohamad Amr |
+| Purpose | Generate ("vibe-code") a prototype that demonstrates all 5 features and all 15 requirements of the SRS and that the instructor and TA can run without installing anything. |
+| Prompting | The prototype was generated from the approved plan and the SRS: one plain HTML/CSS/JavaScript app with a role switcher, demo data, simulated e-mail outbox, simulated offline mode, demo clock tools, requirement tags on every screen and a Traceability tab. |
+| Output | `index.html`, `app.js`, `data.js`, `i18n.js`, `styles.css`, `README.md` (run instructions and demo script). |
+| Verification by the AI tool | The tool ran an automated browser test (Playwright, headless Chromium) that walked through the demo script for R01–R15 and checked the results: duplicate detection and following (R03), storage-failure handling and reload (R02), language switch keeping input (R04), on-call notice in and out of working hours (R07), queue order and overdue mark (R06), reason required for urgency change (R05), agreed slot required without entry permission (R09), contractor job sheet without personal data (R08, R15), offline queue and sync (R10), notifications to reporter and followers in their language (R12), confirm fix (R13), monthly report and CSV export (R14), no horizontal scrolling at phone width, and no JavaScript errors. |
+| Problems found and fixed during testing | (1) The original "set clock to Saturday 22:00" demo moved the clock forward several days, which also auto-closed the resolved demo request needed for R13; replaced by a working-hours override that does not move the clock. (2) The assign form lost its entered values when a validation error was shown; values are now kept. (3) The open demo-tools bar covered the Submit button; extra page padding added. |
+| Verification by the team | *TODO (each feature owner): run the demo steps for your feature, write what you checked and what you changed.* |
+
+## Entries by other team members
+
+*Each member adds an entry here for any AI use of their own (date, tool, purpose and output, verification and changes).*
