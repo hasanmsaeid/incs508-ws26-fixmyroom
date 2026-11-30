@@ -8,11 +8,11 @@ Requirements Engineering (INCS508), German International University, Winter 2026
 
 | Full name | Student ID | GitHub username |
 |---|---|---|
-| Mohamad Amr | 16009149 | `TODO` |
-| Hasan Mahmoud | 16005045 | `TODO` |
-| Ahmed Dakroury | 16004521 | `TODO` |
-| Rawda Waffaey | 16009445 | `TODO` |
-| Yehia El Aassy | `TODO` | `TODO` |
+| Mohamad Amr | 16009149 | [`mohamadkhallaf`](https://github.com/mohamadkhallaf) |
+| Hasan Mahmoud | 16005045 | [`hasanmsaeid`](https://github.com/hasanmsaeid) |
+| Ahmed Dakroury | 16004521 | [`ahmeddakroury`](https://github.com/ahmeddakroury) |
+| Rawda Waffaey | 16009445 | [`rawdawaffaey`](https://github.com/rawdawaffaey) |
+| Yehia El Aassy | `TODO` | [`YehiaAyman121`](https://github.com/YehiaAyman121) |
 
 ## Milestone 1 (branch `Itr1`)
 
