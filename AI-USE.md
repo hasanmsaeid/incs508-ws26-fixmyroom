@@ -42,6 +42,17 @@ Every team member adds their own entries, committed from their own GitHub accoun
 | Problems found and fixed during testing | (1) The original "set clock to Saturday 22:00" demo moved the clock forward several days, which also auto-closed the resolved demo request needed for R13; replaced by a working-hours override that does not move the clock. (2) The assign form lost its entered values when a validation error was shown; values are now kept. (3) The open demo-tools bar covered the Submit button; extra page padding added. |
 | Verification by the team | *TODO (each feature owner): run the demo steps for your feature, write what you checked and what you changed.* |
 
+### 4. Consistency check before submission
+
+| Field | Entry |
+|---|---|
+| Date | 30 Nov 2026 |
+| Tool | Claude (Anthropic), used through Claude Code |
+| Team member | Mohamad Amr |
+| Purpose | Add `M1/` to the `Itr1` branch, then check the SRS against the case description and the milestone description, and the prototype against the SRS. |
+| Output | Findings and small fixes. SRS: R06 now states that the head caretaker sees all open requests and each caretaker only their own jobs, which matches BR-09 and the prototype; prototype labels quoted in R02, R09 and R13 now match the prototype exactly; revision 1.0.1 added. Prototype: the Outbox hint states that it is a demo view, because it shows every user's e-mails, which the real system must not do (R15, BR-09); R06 text on the Traceability tab updated; demo script step 6 names the correct button (*Confirm urgency*); the prototype README notes which tabs are demo aids and that the housing office view is not shown. |
+| Verification and changes | The tool read the case PDF, the milestone PDF, `M1/SRS.md` and all prototype source files and compared them requirement by requirement (statement, acceptance criteria, traceability rows, demo steps, on-screen labels). The milestone checklist was confirmed: 5 features, 15 requirements (11 FR, 2 NFR, 2 C), one feature per requirement, traceability to the case (Appendix D.2) and to the prototype (Appendix D.1 and the Traceability tab). The JavaScript files were syntax-checked after the change. Reviewed and approved by Mohamad Amr. |
+
 ## Entries by other team members
 
 *Each member adds an entry here for any AI use of their own (date, tool, purpose and output, verification and changes).*

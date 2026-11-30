@@ -28,6 +28,7 @@
 | Version | Date | Author | Change |
 |---|---|---|---|
 | 1.0 | 30 Nov 2026 | Team FixMyRoom | First version for Milestone 1: 5 features (F1–F5), 15 requirements (R01–R15). |
+| 1.0.1 | 30 Nov 2026 | Mohamad Amr | Consistency check against the case, the milestone description and the prototype: R06 states which queue each role sees (BR-09); prototype labels in R02, R09 and R13 match the prototype. |
 
 ---
 
@@ -218,7 +219,7 @@ Residents report a problem in their own room or in a shared area and know immedi
 *Acceptance criteria:*
 - Given a successful submission, when the confirmation is shown, then the request with that number can be found in the resident's *My requests* list after a page reload.
 - Given that storing fails, when the resident submits, then no request number is shown, an error is shown, and all entered fields are still filled in.
-*Source:* BG1; problem "requests get lost" · *Prototype:* confirmation banner with request number; Demo panel → *Simulate storage failure*.
+*Source:* BG1; problem "requests get lost" · *Prototype:* confirmation banner with request number; Demo tools → *Simulate storage failure*.
 
 **R03** · FR · F1
 *Statement:* When a resident reports a problem in a shared area, the system shall show the open requests for the same location and category and let the resident follow an existing request instead of creating a new one.
@@ -256,7 +257,7 @@ Each request gets an urgency level and a deadline, and caretakers work from one 
 *Source:* Q1 ("What makes a request urgent, and who decides?"); open item "How urgency is decided"; BG2 · *Prototype:* Head caretaker → request detail → *Urgency* panel; request history.
 
 **R06** · FR · F2
-*Statement:* The system shall show caretakers and the head caretaker a queue of open requests ordered by urgency and then by target deadline (BR-02), with requests past their deadline marked as overdue.
+*Statement:* The system shall show the head caretaker a queue of all open requests, and each caretaker a queue of the open requests assigned to them (BR-09), ordered by urgency and then by target deadline (BR-02), with requests past their deadline marked as overdue.
 *Acceptance criteria:*
 - Given an Emergency, an Urgent and a Normal request, when the queue is opened, then they appear in that order; requests with the same urgency appear by earliest deadline first.
 - Given a request whose deadline has passed and which is not *Resolved* or *Closed*, when the queue is shown, then the request is marked *Overdue*.
@@ -295,8 +296,8 @@ The head caretaker assigns each request to a caretaker or an external contractor
 *Statement:* The system shall record, for each request in a resident's room, whether the resident permits entry in their absence, and shall apply BR-03 when the request is assigned.
 *Acceptance criteria:*
 - Given a request where the resident did **not** permit entry, when the head caretaker assigns it, then the system requires an agreed visit date and time slot before the assignment can be saved.
-- Given a request where the resident permitted entry, when it is assigned, then the visit date alone is enough, and the job shows "Entry permitted".
-- Given an *Emergency* request, when it is assigned, then no agreed slot is required and the job shows "Emergency entry – inform resident afterwards".
+- Given a request where the resident permitted entry, when it is assigned, then the visit date alone is enough, and the job shows "Entry permitted when resident is absent".
+- Given an *Emergency* request, when it is assigned, then no agreed slot is required and the job shows "Emergency entry allowed – inform resident afterwards".
 *Source:* Q3 ("May a caretaker enter a room when the resident is not there?"); open item "Rules for entering residents' rooms" · *Prototype:* entry-permission choice on the report form; entry rule in the *Assign* panel and on the caretaker job card.
 
 **R10** · NFR (availability) · F3
@@ -339,7 +340,7 @@ Residents always know the status of their request, are told when it changes, and
 - Given a *Resolved* request, when the resident clicks *Confirm fixed*, then the status becomes *Closed*.
 - Given a *Resolved* request, when the resident clicks *Not fixed* within 7 days and gives a reason, then the status becomes *Triaged* again and the request returns to the queue.
 - Given a *Resolved* request with no resident response for 7 days, then the status becomes *Closed* automatically.
-*Source:* Scope "Closing requests"; BG1 (a request is not closed without the resident's chance to object) · *Prototype:* Resident → request detail → *Confirm fixed* / *Not fixed*; Demo panel → *Advance clock 8 days*.
+*Source:* Scope "Closing requests"; BG1 (a request is not closed without the resident's chance to object) · *Prototype:* Resident → request detail → *Confirm fixed* / *Not fixed – reopen*; Demo tools → *+8 days*.
 
 ### 4.5 F5 – Management Reports
 
@@ -531,7 +532,7 @@ flowchart LR
 | R03 | FR | F1 | Show open shared-area requests; follow instead of duplicate | Q4, "reported several times" | Report form → duplicate box |
 | R04 | C | F1 | Resident UI and notifications in English and German | Open item "Supported languages" | Header → EN/DE switch |
 | R05 | FR | F2 | Propose urgency (BR-01); head caretaker confirms or changes, logged | Q1, BG2 | Head caretaker → request → Urgency panel |
-| R06 | FR | F2 | Queue by urgency then deadline; overdue marked | "No overview of priorities", BG2 | Head caretaker → Queue; Caretaker → My jobs |
+| R06 | FR | F2 | Queue by urgency then deadline (head caretaker: all; caretaker: own jobs); overdue marked | "No overview of priorities", BG2 | Head caretaker → Queue; Caretaker → My jobs |
 | R07 | FR | F2 | Out-of-hours emergency shows on-call number | Q2 | Report form → on-call notice; Demo tools → Pretend it is Saturday 22:00 |
 | R08 | FR | F3 | Assign to caretaker or contractor with visit date | Scope "Assigning and scheduling work" | Head caretaker → request → Assign panel; Outbox |
 | R09 | FR | F3 | Record entry permission; apply BR-03 on assignment | Q3, open item "Rules for entering rooms" | Report form → entry choice; Assign panel; job card |

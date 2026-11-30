@@ -38,6 +38,8 @@ Plain HTML, CSS and JavaScript, no frameworks and no build step, chosen so that 
 
 Public holidays are ignored when the prototype counts working days (BR-02, BR-06).
 
+The **Outbox** and **Traceability** tabs and the **Demo tools** bar are demo aids, not part of the product, so they are visible to every demo user. In the real system nobody sees other people's e-mails (BR-09, R15). The housing office's read-only access (SRS 2.3, BR-09) is not shown in the prototype; no requirement depends on it.
+
 ## Requirement tags and traceability
 
 Every screen shows small purple tags such as `R05` next to the element that implements a requirement. Hover a tag to see the requirement text. The **Traceability** tab lists R01–R15 with the screen and a demo step for each. The same mapping is in SRS Appendix D.
@@ -64,7 +66,7 @@ All names, phone numbers and e-mail addresses are fictional.
 | 3 | Omar Haddad | **Demo tools → Simulate storage failure**, click **Submit**: error, no number, input kept. Untick it, submit again: request number shown. Reload the page and open **My requests**: it is there. | R02, R11 |
 | 4 | Omar Haddad | **Demo tools → Pretend it is Saturday 22:00**, then answer *Yes* to the danger question: the on-call number appears. **Use the clock** afterwards. | R07 |
 | 5 | Dariusz Nowak | **Queue**: Emergency first, then Urgent, then Normal; FMR-1104 is *Overdue*. | R06 |
-| 6 | Dariusz Nowak | Open FMR-1102, set urgency *Urgent* (a reason is required), **Change urgency**. Assign to Jonas Weber with a date but no time: blocked (resident said No to entry). Add a time: assigned. | R05, R08, R09 |
+| 6 | Dariusz Nowak | Open FMR-1102, set urgency *Urgent* (a reason is required), **Confirm urgency**. Assign to Jonas Weber with a date but no time: blocked (resident said No to entry). Add a time: assigned. | R05, R08, R09 |
 | 7 | Dariusz Nowak | Open FMR-1107, **Confirm urgency**, assign to *Rohr-Express Berlin*. Open **Outbox**: the job sheet has no resident name or contact. | R08, R15 |
 | 8 | Jonas Weber | **My jobs**: tick **Simulate no signal**, click **Start work**: "waiting to sync". Untick: it syncs. | R10 |
 | 9 | anyone | **Outbox**: one notification per status change to the reporter and every follower, Mei Chen's in German. | R12, R04 |
