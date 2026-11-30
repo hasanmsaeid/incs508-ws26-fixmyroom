@@ -1,8 +1,10 @@
 # FixMyRoom – Prototype (Milestone 1)
 
+
 A clickable prototype of FixMyRoom that demonstrates all five features (F1–F5) and all fifteen requirements (R01–R15) of [`../SRS.md`](../SRS.md).
 
 ## How to run
+
 
 No installation, no server, no internet connection needed.
 
