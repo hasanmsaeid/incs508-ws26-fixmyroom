@@ -646,7 +646,7 @@ function viewReport() {
   const u = me();
   const d = UI.draft;
   const b = u.room[0];
-  const proposed = d.danger && d.unusable ? proposeUrgency({ danger: d.danger, unusable: d.unusable }) : null;
+  const proposed = d.danger === 'yes' || (d.danger && d.unusable) ? proposeUrgency({ danger: d.danger, unusable: d.unusable }) : null;
   const out = !isWorkingHours(now());
   const opt = (v, label, cur) => `<option value="${v}" ${cur === v ? 'selected' : ''}>${esc(label)}</option>`;
   const radio = (field, v) => `<label class="radio"><input type="radio" name="${field}" data-field="${field}" value="${v}" ${d[field] === v ? 'checked' : ''}> ${t(v === 'yes' ? 'yes' : 'no')}</label>`;
