@@ -60,8 +60,6 @@ Every team member adds their own entries, committed from their own GitHub accoun
 
 ## Milestone 2 (Itr2)
 
-*As the Milestone 2 description allows, AI help on the SRS is not logged here; this section covers the prototype.*
-
 ### 5. Updating the prototype for Itr2 (`M2/prototype/`)
 
 | Field | Entry |
@@ -69,7 +67,7 @@ Every team member adds their own entries, committed from their own GitHub accoun
 | Date | 11 Dec 2026 |
 | Tool | Claude (Anthropic), used through the Claude app |
 | Team member | Rawda Waffaey |
-| Purpose | Update the Milestone 1 prototype so it matches the Itr2 SRS: remove F5 (Reports screen, Ops head user, R14, R15), add F6 Contractor work handling (R17–R22), the emergency-entry e-mail of R12, and the new requirement tags (R16, R23). |
+| Purpose | Update the Milestone 1 prototype so it matches the Itr2 requirements: remove F5 (Reports screen, Ops head user, R14, R15), add F6 Contractor work handling (R17–R22), the emergency-entry e-mail of R12, and the new requirement tags (R16, R23). |
 | Output | Changes to the M1 files, copied to `M2/prototype/`: `app.js` (contractor job e-mail and job link, contractor job page with accept / decline / report completion, *To verify* tab and completion-report panel for the head caretaker, "No contractor response" mark and sorting (BR-10), job links that stop working, emergency-entry e-mail, removed report code), `data.js` (Ops head user removed, requirement list R01–R13 and R16–R23), `i18n.js` (English and German texts for F6), `styles.css` (three new status chips), `README.md` (what changed, demo steps 11–16). `index.html` is unchanged. |
 | Verification by the AI tool | The changed files were syntax-checked, then the prototype was run in a browser and an automated click-through checked 30 points: Ops head user gone, FMR-1108 marked after +8 hours (R21), job page opens and job page and job e-mail contain no resident data (R17), decline needs a reason and returns the request to the queue, old link stops working (R18, R22), reassigning creates a new job, accept → *In progress*, note shorter than 10 characters refused, completion report appears under *To verify* (R19), send back needs a reason and e-mails the contractor, accept work → *Resolved* (R20), urgency change needs a reason (R16), emergency without slot and emergency-entry e-mail to the resident (R09, R12), old and changed job links show no data (R22), Traceability tab updated, resident can confirm a contractor job (R13), German texts (R04). No JavaScript errors. |
 | Verification by the team | *TODO (each member): run the demo steps for your feature in `M2/prototype/README.md` and write what you checked and what you changed.* |
