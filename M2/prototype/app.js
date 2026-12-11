@@ -428,7 +428,7 @@ function jobAccept(token) {
 function jobDecline(token) {
   const r = byId(S.jobs[token].req);
   const reason = document.getElementById('job-reason').value.trim();
-  if (!reason) { showErrors([t('err.reason')]); return; }
+  if (!reason) { showErrors([t('err.jobReason')]); return; }
   r.job.state = 'declined';
   S.jobs[token].valid = false;   // R22
   r.history.push({ t: now(), by: r.job.contractor, type: 'jobdecline', reason });
@@ -448,7 +448,7 @@ function jobReport(token) {
   const r = byId(S.jobs[token].req);
   const note = document.getElementById('job-note').value.trim();
   UI.jobNote = note;
-  if (note.length < 10) { showErrors([t('err.description')]); return; }
+  if (note.length < 10) { showErrors([t('err.jobNote')]); return; }
   r.job.reports.push({ t: now(), note, photos: UI.jobPhotos.slice(0, 3), open: true });
   r.job.sentBack = '';
   r.history.push({ t: now(), by: r.job.contractor, type: 'jobreport' });
@@ -475,7 +475,7 @@ function workAccept(id) {
 function workSendBack(id) {
   const r = byId(id);
   const reason = document.getElementById('sb-reason').value.trim();
-  if (!reason) { showErrors([t('err.reason')]); return; }
+  if (!reason) { showErrors([t('err.jobReason')]); return; }
   r.job.reports.forEach(x => { x.open = false; });
   r.job.sentBack = reason;
   r.history.push({ t: now(), by: S.user, type: 'worksentback', reason });
