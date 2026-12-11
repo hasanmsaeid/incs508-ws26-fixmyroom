@@ -116,7 +116,7 @@ flowchart LR
 ### 2.2 Product Functions
 
 - **F1 Report a problem:** residents report a problem in their room or a shared area and receive a request number; duplicates in shared areas are avoided.
-- **F2 Triage and prioritise:** each request gets an urgency level and a target deadline; caretakers see one prioritised queue; out-of-hours emergencies are routed to the on-call number.
+- **F2 Triage and prioritise:** each request gets an urgency level and a target deadline; the head caretaker sees one prioritised queue of all open requests and each caretaker a prioritised list of their own jobs; out-of-hours emergencies are routed to the on-call number.
 - **F3 Assign and schedule work:** the head caretaker assigns work to a caretaker or an external contractor with a visit date, respecting room-entry rules; caretakers can work without signal.
 - **F4 Track and close:** residents see the status and history of their requests, are notified of every change, and confirm or reopen the fix.
 - ~~**F5 Management reports**~~ – removed in Itr2 (see 1.4 and Appendix F).
@@ -146,7 +146,6 @@ flowchart LR
 ### 2.5 Design and Implementation Constraints
 
 - The system stores personal data about residents and must comply with GDPR (R23).
-- The resident interface is available in English and German (R04).
 - The budget is limited and approved by the management board. Release 1.0 is therefore a browser-based application without native apps, built on open-source components, so that no per-user licences are needed.
 - External contractors do not receive system accounts in release 1.0 (YAGNI); they work through a job link (F6, 3.4).
 
@@ -257,13 +256,13 @@ Residents report a problem in their own room or in a shared area and know immedi
 
 #### 4.2.1 Description and Priority
 
-Each request gets an urgency level and a deadline, and caretakers work from one prioritised queue instead of a printed list. Addresses BG2, Q1, Q2 and the case problem "caretakers have no overview of priorities". **Priority: High.**
+Each request gets an urgency level and a deadline, so the head caretaker works from one prioritised queue and each caretaker from a prioritised list of their own jobs, instead of a printed list. Addresses BG2, Q1, Q2 and the case problem "caretakers have no overview of priorities". **Priority: High.**
 
 #### 4.2.2 Stimulus/Response Sequences
 
 1. Resident answers two short questions while reporting → system proposes an urgency level (R05).
 2. Head caretaker opens the request → confirms or changes the urgency, giving a reason (R16).
-3. Caretaker or head caretaker opens the queue → system lists requests by urgency and deadline (R06).
+3. Head caretaker opens the queue, or a caretaker opens *My jobs* → system lists requests by urgency and deadline (R06).
 4. Resident reports an emergency outside working hours → system shows the on-call number (R07).
 
 #### 4.2.3 Requirements
@@ -712,4 +711,4 @@ We checked every active requirement against the PDRE principles of Lecture 8 aga
 | 5 | Changed R04 from C to NFR | [modified] R04 | Language support is a usability quality, not a limit on how we build the system. Section 5.4 already listed it under usability, so Itr1 contradicted itself. We also added an AC for notifications, which the statement already covered but no AC tested. |
 | 6 | R08 no longer describes the job sheet | [modified] R08 | Contractor handling now lives in F6 only, so R08 just leads to the job e-mail (Feature Envy, DRY). |
 | 7 | R12 also covers emergency entry | [modified] R12 | BR-03 says the resident is told afterwards when staff enter in an emergency, but no Itr1 requirement actually did that. |
-| 8 | Other fixes outside the requirements | none | 1.1, 1.2 (no longer "exactly 15"), the BG table in 1.4, 1.5, 2.1–2.7 (contractors, A1 changed, A5 added, R15 → R23), 3.1–3.4 (job sheet → job e-mail, contractor access), 5.1–5.5 (BR references, BR-03/07/08/09 updated, new BR-10), 6, glossary, both diagrams, TBD-4 closed, TBD-5 added, Appendices D and E. |
+| 8 | Other fixes outside the requirements | none | 1.1, 1.2 (no longer "exactly 15"), the BG table in 1.4, 1.5, 2.1–2.7 (contractors, A1 changed, A5 added, R15 → R23, language support no longer listed as a constraint in 2.5 because R04 is now an NFR, F2 text now says caretakers see only their own jobs as in R06), 4.2.1–4.2.2, 3.1–3.4 (job sheet → job e-mail, contractor access), 5.1–5.5 (BR references, BR-03/07/08/09 updated, new BR-10), 6, glossary, both diagrams, TBD-4 closed, TBD-5 added, Appendices D and E. |
