@@ -1,6 +1,6 @@
 # AI Use Log
 
-This file records every use of AI tools in Milestone 1, as required by the project description: date, tool, team member, purpose and output, and how the output was verified, tested and modified.
+This file records the use of AI tools in Milestone 1 and Milestone 2, as required by the project description: date, tool, team member, purpose and output, and how the output was verified, tested and modified.
 
 Every team member adds their own entries, committed from their own GitHub account.
 
@@ -57,3 +57,19 @@ Every team member adds their own entries, committed from their own GitHub accoun
 | Purpose | Check feature F4 (R11–R13) in the prototype against the SRS (Section 4.4, BR-07, BR-08) and demo steps 9–10 (Outbox notifications, *My requests*, *Confirm fixed* / *Not fixed – reopen*). |
 | Output | A review of the F4 code in `app.js` and the F4 texts in `i18n.js`. *My requests* lists the resident's own and followed requests with status and planned visit date, and the detail view shows the dated history (R11). Every status change, including a reopen and the automatic close, notifies the reporter and all followers in their own language (R12, R04). Only the reporting resident sees *Confirm fixed* / *Not fixed – reopen*; reopening requires a reason and sets the request back to *Triaged*; a *Resolved* request closes automatically after 7 days (R13, BR-08). One bug found: after clicking *Not fixed – reopen* without a reason and then *Confirm fixed*, the red error message stayed on screen next to the success message. |
 | Verification and changes | The AI compared the code with each acceptance criterion of R11–R13 and BR-08. The bug was fixed in `M1/prototype/app.js`: `residentConfirm` now clears the error message, as `residentReopen` already did. Open point for the team: after a reopen, the request keeps its old assignee and visit date, so *My requests* still shows the old visit date until it is reassigned. The change was committed by Rawda Waffaey from her own GitHub account. |
+
+## Milestone 2 (Itr2)
+
+*As the Milestone 2 description allows, AI help on the SRS is not logged here; this section covers the prototype.*
+
+### 5. Updating the prototype for Itr2 (`M2/prototype/`)
+
+| Field | Entry |
+|---|---|
+| Date | 11 Dec 2026 |
+| Tool | Claude (Anthropic), used through the Claude app |
+| Team member | Rawda Waffaey |
+| Purpose | Update the Milestone 1 prototype so it matches the Itr2 SRS: remove F5 (Reports screen, Ops head user, R14, R15), add F6 Contractor work handling (R17–R22), the emergency-entry e-mail of R12, and the new requirement tags (R16, R23). |
+| Output | Changes to the M1 files, copied to `M2/prototype/`: `app.js` (contractor job e-mail and job link, contractor job page with accept / decline / report completion, *To verify* tab and completion-report panel for the head caretaker, "No contractor response" mark and sorting (BR-10), job links that stop working, emergency-entry e-mail, removed report code), `data.js` (Ops head user removed, requirement list R01–R13 and R16–R23), `i18n.js` (English and German texts for F6), `styles.css` (three new status chips), `README.md` (what changed, demo steps 11–16). `index.html` is unchanged. |
+| Verification by the AI tool | The changed files were syntax-checked, then the prototype was run in a browser and an automated click-through checked 30 points: Ops head user gone, FMR-1108 marked after +8 hours (R21), job page opens and job page and job e-mail contain no resident data (R17), decline needs a reason and returns the request to the queue, old link stops working (R18, R22), reassigning creates a new job, accept → *In progress*, note shorter than 10 characters refused, completion report appears under *To verify* (R19), send back needs a reason and e-mails the contractor, accept work → *Resolved* (R20), urgency change needs a reason (R16), emergency without slot and emergency-entry e-mail to the resident (R09, R12), old and changed job links show no data (R22), Traceability tab updated, resident can confirm a contractor job (R13), German texts (R04). No JavaScript errors. |
+| Verification by the team | *TODO (each member): run the demo steps for your feature in `M2/prototype/README.md` and write what you checked and what you changed.* |
