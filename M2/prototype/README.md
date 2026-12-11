@@ -69,7 +69,7 @@ Start with **Demo tools → Reset demo data**.
 
 | # | Sign in as | Do this | Shows |
 |---|---|---|---|
-| 1 | Omar Haddad | **Report a problem**: location *B-L1*, category *Appliances*. The existing request FMR-1101 is listed. Click **Follow this request**. | R03, R15 |
+| 1 | Omar Haddad | **Report a problem**: location *B-L1*, category *Appliances*. The existing request FMR-1101 is listed. Click **Follow this request**. | R03, R23 |
 | 2 | Omar Haddad | Report: *My room*, *Heating*, a description, answer the two urgency questions (No / Yes), entry *No*, add photos (a 4th is refused). Switch **DE** and back: input is kept. | R01, R04, R05, R09 |
 | 3 | Omar Haddad | **Demo tools → Simulate storage failure**, click **Submit**: error, no number, input kept. Untick it, submit again: request number shown. Reload the page and open **My requests**: it is there. | R02, R11 |
 | 4 | Omar Haddad | **Demo tools → Pretend it is Saturday 22:00**, then answer *Yes* to the danger question: the on-call number appears. **Use the clock** afterwards. | R07 |
