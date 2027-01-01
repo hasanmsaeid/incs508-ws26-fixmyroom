@@ -1,3 +1,5 @@
+**Prototype demo video:** https://drive.google.com/file/d/10YDvJ1LLBPgdda9jIcOhErSLyw-b93jv/view?usp=sharing
+
 # incs508-ws26-fixmyroom
 
 Requirements Engineering (INCS508), German International University, Winter 2026.
